@@ -5,41 +5,41 @@
     "dcterms": "http://purl.org/dc/terms/"
   },
   "@type": "Photograph",
-  "@id": "https://TWOJ-LOGIN.github.io/NAZWA-REPOZYTORIUM/items/OBJECTID.html",
-  "identifier": "UZUPEŁNIJ (objectid)",
-  "name": "UZUPEŁNIJ (tytuł)",
+  "@id": "https://github.com/karolinaszczecina/repozytoria/blob/main/kr_015.json",
+  "identifier": "kr_015",
+  "name": "Kawiarnia »Pod Różą Wiatrów«: wnętrze sali głównej",
   "creator": {
     "@type": "Person",
-    "name": "UZUPEŁNIJ (twórca)"
+    "name": "Leon Mrozowicki"
   },
-  "dateCreated": "UZUPEŁNIJ (rrrr-mm-dd)",
-  "description": "UZUPEŁNIJ (opis)",
-  "keywords": "UZUPEŁNIJ, tematy, po przecinku",
+  "dateCreated": "1927-12-10",
+  "description": "Wnętrze artystycznej kawiarni przy ulicy Floriańskiej 23. Na ścianach polichromie z motywami róży, przy stolikach goście z kręgu malarzy i literatów. Projekt wnętrz Heleny Sawickiej-Dunin.",
+  "keywords": "kawiarnie, życie artystyczne, wnętrza, Sawicka-Dunin",
   "contentLocation": {
     "@type": "Place",
-    "name": "UZUPEŁNIJ (miejsce)",
+    "name": "ul. Floriańska 23, Stare Miasto",
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 0.0,
-      "longitude": 0.0
+      "latitude": 50.0647,
+      "longitude": 19.9400
     }
   },
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "image": "UZUPEŁNIJ (pełny adres obrazu)",
   "inLanguage": "pl",
-  "dc:title": "UZUPEŁNIJ",
-  "dc:creator": "UZUPEŁNIJ",
-  "dc:subject": "UZUPEŁNIJ",
-  "dc:description": "UZUPEŁNIJ",
-  "dc:publisher": "UZUPEŁNIJ (kto udostępnia, np. Fikcyjne Archiwum Krakowskie)",
-  "dc:contributor": "UZUPEŁNIJ (lub wpisz: brak)",
-  "dc:date": "UZUPEŁNIJ",
-  "dc:type": "UZUPEŁNIJ (np. Image)",
-  "dc:format": "UZUPEŁNIJ (np. image/jpeg)",
-  "dc:identifier": "UZUPEŁNIJ",
-  "dc:source": "UZUPEŁNIJ",
+  "dc:title": "Kawiarnia »Pod Różą Wiatrów«: wnętrze sali głównej",
+  "dc:creator": "Leon Mrozowicki",
+  "dc:subject": "kawiarnie; życie artystyczne; wnętrza; Sawicka-Dunin",
+  "dc:description": "Wnętrze artystycznej kawiarni przy ulicy Floriańskiej 23. Na ścianach polichromie z motywami róży, przy stolikach goście z kręgu malarzy i literatów. Projekt wnętrz Heleny Sawickiej-Dunin.",
+  "dc:publisher": "Fikcyjne Archiwum Krakowskie",
+  "dc:contributor": "brak",
+  "dc:date": "1927-12-10",
+  "dc:type": "Image",
+  "dc:format": "image/jpeg",
+  "dc:identifier": "kr_015",
+  "dc:source": "Fikcyjne Archiwum Krakowskie (zbiór dydaktyczny)",
   "dc:language": "pol",
-  "dc:relation": "UZUPEŁNIJ (lub wpisz: brak)",
-  "dc:coverage": "UZUPEŁNIJ (miejsce lub czas)",
-  "dc:rights": "UZUPEŁNIJ"
+  "dc:relation": "brak",
+  "dc:coverage": "ul. Floriańska 23, Stare Miasto",
+  "dc:rights": "Materiał dydaktyczny, treść fikcyjna (CC0)"
 }
