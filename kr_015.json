@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "Photograph",
+  "@id": "https://TWOJ-LOGIN.github.io/NAZWA-REPOZYTORIUM/items/OBJECTID.html",
+  "identifier": "UZUPEŁNIJ (objectid)",
+  "name": "UZUPEŁNIJ (tytuł)",
+  "creator": {
+    "@type": "Person",
+    "name": "UZUPEŁNIJ (twórca)"
+  },
+  "dateCreated": "UZUPEŁNIJ (rrrr-mm-dd)",
+  "description": "UZUPEŁNIJ (opis)",
+  "keywords": "UZUPEŁNIJ, tematy, po przecinku",
+  "contentLocation": {
+    "@type": "Place",
+    "name": "UZUPEŁNIJ (miejsce)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 0.0,
+      "longitude": 0.0
+    }
+  },
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "image": "UZUPEŁNIJ (pełny adres obrazu)",
+  "inLanguage": "pl",
+  "dc:title": "UZUPEŁNIJ",
+  "dc:creator": "UZUPEŁNIJ",
+  "dc:subject": "UZUPEŁNIJ",
+  "dc:description": "UZUPEŁNIJ",
+  "dc:publisher": "UZUPEŁNIJ (kto udostępnia, np. Fikcyjne Archiwum Krakowskie)",
+  "dc:contributor": "UZUPEŁNIJ (lub wpisz: brak)",
+  "dc:date": "UZUPEŁNIJ",
+  "dc:type": "UZUPEŁNIJ (np. Image)",
+  "dc:format": "UZUPEŁNIJ (np. image/jpeg)",
+  "dc:identifier": "UZUPEŁNIJ",
+  "dc:source": "UZUPEŁNIJ",
+  "dc:language": "pol",
+  "dc:relation": "UZUPEŁNIJ (lub wpisz: brak)",
+  "dc:coverage": "UZUPEŁNIJ (miejsce lub czas)",
+  "dc:rights": "UZUPEŁNIJ"
+}
